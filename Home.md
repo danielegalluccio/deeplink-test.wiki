@@ -1,4 +1,4 @@
 Welcome to the deeplink-test wiki!
 
 
-[google](bbc.co.uk)
+[google](http://bbc.co.uk)
