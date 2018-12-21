@@ -1,4 +1,5 @@
 Welcome to the deeplink-test wiki!
 
 
-[google](http://bbc.co.uk)
+[bbc](http://bbc.co.uk)
+[mymedsandme.dev](com.reportum.mymedsandme.dev://)
